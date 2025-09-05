@@ -1,0 +1,34 @@
+{
+  "name": "plaixa-themes",
+  "displayName": "Plaixa Theme",
+  "description": "Plaixa official vscode theme.",
+  "version": "1.0.0",
+  "publisher": "Plaixa",
+  "engines": {
+    "vscode": "*"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Plaixa MM Dark",
+        "label": "Plaixa MM Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark_mm.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "plaixa-mm-icons",
+        "label": "Plaixa MM Icons",
+        "path": "./icons/icon_mm.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Plaixa-Official/plx-theme-vscode.git"
+  }
+}
