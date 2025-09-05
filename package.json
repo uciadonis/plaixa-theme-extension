@@ -1,9 +1,15 @@
 {
-  "name": "plaixa-themes",
-  "displayName": "Plaixa Theme",
-  "description": "Plaixa official vscode theme.",
+  "name": "vscode-theme-plaixa",
+  "private": true,
   "version": "1.0.0",
+  "displayName": "%displayName%",
+  "description": "%description%",
   "publisher": "Plaixa",
+  "license": "MIT",
+  "scripts": {
+    "update": "node ./build/update-icon-theme.js",
+    "build": "node build/merge-icube-theme.js"
+  },
   "engines": {
     "vscode": "*"
   },
@@ -23,7 +29,7 @@
       {
         "id": "plaixa-mm-icons",
         "label": "Plaixa MM Icons",
-        "path": "./icons/icon_mm.json"
+        "path": "./icons/icube-seti-icon-theme.json"
       }
     ]
   },
